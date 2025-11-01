@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python logs
+*.log
+
+# Pytest cache
+.pytest_cache/
+
+# Migrations / DB files (if any)
+*.db
+*.sqlite3
+
+# Byte-compiled / C extensions
+*.so
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
